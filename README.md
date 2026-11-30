@@ -37,7 +37,7 @@ exercise-deserts/
 │   ├── county/              plots for question 1
 │   └── tracts/              plots for question 2
 ├── notebooks/
-│   ├── 01_county_comparison.ipynb    scratch work for question 1
+│   ├── 01_county_health_descriptive_analysis.ipynb    county missingness and descriptives
 │   └── 02_hidalgo_tracts.ipynb       scratch work for question 2
 ├── scripts/
 │   └── make_sample_data.py  fake data for testing
