@@ -38,7 +38,11 @@ exercise-deserts/
 │   └── tracts/              plots for question 2
 ├── notebooks/
 │   ├── 01_county_health_descriptive_analysis.ipynb    county missingness and descriptives
-│   └── 02_hidalgo_tracts.ipynb       scratch work for question 2
+│   ├── 01_county_health_hypothesis_testing.ipynb      county hypothesis tests and models
+│   ├── 02_hidalgo_tracts_data_transformation.ipynb    combine tract health and park data
+│   ├── 02_hidalgo_tracts_descriptive_analysis.ipynb   Hidalgo tract descriptives and plots
+│   ├── 02_hidalgo_tracts_hypothesis_testing.ipynb     Hidalgo access comparisons and tests
+│   └── 02_hidalgo_tracts.ipynb                        scratch work for question 2
 ├── scripts/
 │   └── make_sample_data.py  fake data for testing
 └── src/

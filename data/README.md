@@ -10,6 +10,7 @@ The raw files in `data/raw/` are not committed. You only need them if you change
 | --- | --- | --- |
 | `processed/chr_counties.csv` | 3,159 US counties | fips, state, county, exercise_access, uninsured, diabetes, obesity, inactivity, median_income |
 | `processed/places_tracts_48215.csv` | 211 Hidalgo County tracts | tract_fips, state, county, county_fips, population, diabetes, inactivity, obesity |
+| `processed/hidalgo_tracts_merged.csv` | 211 Hidalgo County tracts | PLACES health measures plus park access within 0.5 and 1 mile |
 
 All values except income and population are percentages.
 
@@ -40,7 +41,7 @@ The columns we use are split across two sheets:
 - Dataset page: https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-Census-Tract-D/cwsq-ngmh
 - Save as: `data/raw/places_tract_2025.csv`
 
-The full file is about 3 million rows. You don't need all of it. On the dataset page, use **Actions > Query data**, filter CountyFIPS to `48215`, and export as CSV. That gives about 7,000 rows covering every PLACES measure for Hidalgo County.
+The full file is about 3 million rows. You don't need all of it. On the dataset page, use **Actions > Query data**, filter CountyFIPS to `48215`, and export as CSV. That gives about ~7,000 rows covering every PLACES measure for Hidalgo County.
 
 `load_places.py` keeps three measures and pivots to one row per tract:
 
